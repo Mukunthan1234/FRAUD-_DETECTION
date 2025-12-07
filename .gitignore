@@ -1,0 +1,19 @@
+env/
+.venv/
+dataset/
+data/
+model/
+models/
+__pycache__/
+fraud/
+
+# Ignore model & large files
+*.pkl
+*.pickle
+*.zip
+*.rar
+
+# Specific files to ignore
+fraud/model.h5
+fraud/onhot_encoder.pkl
+fraud/scaler.pkl
